@@ -1,17 +1,15 @@
-from src.llm import llm_with_tools
-from src.prompts import SYSTEM_PROMPT
+from src.agent import graph
+from langchain_core.messages import HumanMessage
 
-user_request = "Montre-moi tous mes mails."
+# Demande utilisateur
+user_request = "Affiche-moi les mails non lus."
+# Initialisation de l'état
+initial_state = {
+    "messages": [HumanMessage(content=user_request)]
+}
 
-prompt = f"""
-{SYSTEM_PROMPT}
+# Exécution du workflow
+result = graph.invoke(initial_state)
 
-Utilisateur : {user_request}
-Action : appelle réellement l'outil approprié.
-Ne réponds pas par du texte.
-"""
-
-response = llm_with_tools.invoke(prompt)
-
-print("Réponse :", response.content)
-print("Outils sélectionnés :", response.tool_calls)
+# Affichage de la réponse finale
+print(result["messages"][-1].content)
