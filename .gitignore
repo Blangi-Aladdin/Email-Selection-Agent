@@ -1,0 +1,9 @@
+# Environnement virtuel
+.venv/
+
+# Variables sensibles et clés API
+.env
+
+# Fichiers temporaires Python
+__pycache__/
+*.pyc
