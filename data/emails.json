@@ -1,0 +1,34 @@
+[
+    {
+        "id": 1,
+        "sender": "recrutement@example.com",
+        "subject": "Entretien de stage IA",
+        "body": "Nous souhaitons vous proposer un entretien.",
+        "date": "2026-12-06",
+        "read": false
+    },
+    {
+        "id": 2,
+        "sender": "ami@example.com",
+        "subject": "Invitation au restaurant",
+        "body": "Es-tu disponible samedi soir ?",
+        "date": "2026-12-05",
+        "read": true
+    },
+    {
+        "id": 3,
+        "sender": "promotion@example.com",
+        "subject": "Offre exceptionnelle",
+        "body": "Profitez de 50 % de réduction.",
+        "date": "2026-12-04",
+        "read": false
+    },
+    {
+        "id": 4,
+        "sender": "manager@example.com",
+        "subject": "Réunion de projet",
+        "body": "Merci de préparer le rapport pour lundi.",
+        "date": "2026-12-03",
+        "read": false
+    }
+]
