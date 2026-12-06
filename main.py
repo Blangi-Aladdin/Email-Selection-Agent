@@ -1,44 +1,17 @@
-from src.tools import load_emails
-from src.llm import ask_llm
+from src.llm import llm_with_tools
+from src.prompts import SYSTEM_PROMPT
 
-# Charger les mails
-emails = load_emails()
+user_request = "Montre-moi tous mes mails."
 
-# Parcourir les mails
-for email in emails:
+prompt = f"""
+{SYSTEM_PROMPT}
 
-    prompt = f"""
-    Tu es un assistant spécialisé dans la classification des mails.
+Utilisateur : {user_request}
+Action : appelle réellement l'outil approprié.
+Ne réponds pas par du texte.
+"""
 
-    Règles de classification :
-    - Professionnel : travail, stage, recrutement, réunion.
-    - Personnel : famille, amis, vie privée.
-    - Publicitaire : promotions, offres commerciales.
+response = llm_with_tools.invoke(prompt)
 
-    Exemples :
-
-    Objet : Proposition de CDI
-    Contenu : Nous souhaitons vous recruter.
-    Catégorie : Professionnel
-
-    Objet : Anniversaire
-    Contenu : Viens fêter mon anniversaire dimanche.
-    Catégorie : Personnel
-
-    Objet : Soldes d'hiver
-    Contenu : Bénéficiez de 30 % de réduction.
-    Catégorie : Publicitaire
-
-    Maintenant, classifie ce mail :
-
-    Objet : {email.subject}
-    Contenu : {email.body}
-    Catégorie :
-    """
-
-    response = ask_llm(prompt)
-    response = response.strip().removeprefix("Catégorie :").strip()
-
-    print("Objet :", email.subject)
-    print("Catégorie :", response)
-    print("-------------------------")
+print("Réponse :", response.content)
+print("Outils sélectionnés :", response.tool_calls)
