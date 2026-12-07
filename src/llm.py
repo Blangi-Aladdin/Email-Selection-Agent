@@ -1,8 +1,12 @@
 import os
 from dotenv import load_dotenv
 from langchain_ollama import ChatOllama
-from src.tools import load_emails, get_unread_emails
-
+from src.tools import (
+    load_emails,
+    get_unread_emails,
+    get_emails_by_category
+)
+from src.prompts import CLASSIFICATION_PROMPT
 
 # Charger les variables d'environnement
 load_dotenv()
@@ -13,7 +17,11 @@ llm = ChatOllama(
     temperature=float(os.getenv("LLM_TEMPERATURE"))
 )
 # Liste des outils disponibles
-tools = [load_emails, get_unread_emails]
+tools = [
+    load_emails,
+    get_unread_emails,
+    get_emails_by_category
+]
 
 # Association des outils au LLM
 llm_with_tools = llm.bind_tools(tools)
@@ -21,3 +29,17 @@ llm_with_tools = llm.bind_tools(tools)
 def ask_llm(prompt: str) -> str:
     response = llm.invoke(prompt)
     return response.content
+
+def classify_email(subject: str, body: str) -> str:
+
+    # Construction du prompt
+    prompt = CLASSIFICATION_PROMPT.format(
+        subject=subject,
+        body=body
+    )
+
+    # Interrogation du LLM
+    response = ask_llm(prompt)
+
+    # Nettoyage de la réponse
+    return response.strip().removeprefix("Catégorie :").strip()

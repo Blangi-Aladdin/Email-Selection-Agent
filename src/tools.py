@@ -33,3 +33,26 @@ def get_unread_emails():
         email for email in emails
         if not email["read"]
     ]
+
+@tool("fetch_by_category")
+def get_emails_by_category(category: str):
+    """Retrieve emails by category: Professionnel, Personnel or Publicitaire."""
+
+    from src.llm import classify_email
+
+    emails = load_emails.invoke({})
+    selected_emails = []
+
+    for email in emails:
+
+        # Classification du mail
+        result = classify_email(
+            email["subject"],
+            email["body"]
+        )
+
+        # Vérification de la catégorie
+        if result.lower() == category.lower():
+            selected_emails.append(email)
+
+    return selected_emails

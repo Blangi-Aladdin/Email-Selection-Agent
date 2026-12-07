@@ -1,11 +1,15 @@
 from src.state import AgentState
 from src.llm import llm, llm_with_tools
-from src.prompts import SYSTEM_PROMPT
+from src.prompts import SYSTEM_PROMPT, FINAL_RESPONSE_PROMPT
+from langchain_core.messages import SystemMessage
 from langchain_core.messages import ToolMessage
 from langgraph.prebuilt import ToolNode
 from src.llm import tools
 from langgraph.prebuilt import tools_condition
 from langgraph.graph import StateGraph, START, END
+from langchain_core.messages import AIMessage
+
+
 
 def call_model(state: AgentState):
 
@@ -13,7 +17,14 @@ def call_model(state: AgentState):
 
     # Si un outil vient d'être exécuté
     if isinstance(messages[-1], ToolMessage):
-        response = llm.invoke(messages)
+
+        # Ajouter les instructions de présentation
+        final_messages = [
+            SystemMessage(content=FINAL_RESPONSE_PROMPT)
+        ] + messages
+
+        # Générer la réponse finale
+        response = llm.invoke(final_messages)
 
     # Sinon, sélectionner un outil
     else:
@@ -26,7 +37,25 @@ def call_model(state: AgentState):
 User: {user_request}
 Action:
 """
-        response = llm_with_tools.invoke(prompt)
+        # Maximum de trois tentatives
+        for attempt in range(3):
+
+            response = llm_with_tools.invoke(prompt)
+
+            # Vérification de l'appel d'outil
+            if response.tool_calls:
+                break
+
+            # Renforcement du prompt
+            prompt += """
+        You must generate a real tool call.
+        Do not write the function call as plain text.
+        """
+
+        else:
+            response = AIMessage(
+                content="Impossible de sélectionner un outil après trois tentatives."
+            )
 
     # Retourner la réponse au State
     return {"messages": [response]}

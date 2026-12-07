@@ -1,15 +1,29 @@
 from src.agent import graph
 from langchain_core.messages import HumanMessage
 
-# Demande utilisateur
-user_request = "Affiche-moi les mails non lus."
-# Initialisation de l'état
-initial_state = {
-    "messages": [HumanMessage(content=user_request)]
-}
+print("Bienvenue dans Email Selection Agent")
+print("Tapez 'exit' pour quitter.")
 
-# Exécution du workflow
-result = graph.invoke(initial_state)
+while True:
 
-# Affichage de la réponse finale
-print(result["messages"][-1].content)
+    # Récupération de la demande utilisateur
+    user_request = input("\nVous : ")
+
+    # Condition d'arrêt
+    if user_request.strip().lower() == "exit":
+        break
+
+    # Initialisation de l'état
+    initial_state = {
+        "messages": [HumanMessage(content=user_request)]
+    }
+
+    # Exécution du workflow
+    result = graph.invoke(initial_state)
+
+    # Affichage de la réponse
+    print("\nAgent :", result["messages"][-1].content)
+    # for message in result["messages"]:
+    #     print(type(message).__name__)
+    #     print(message)
+    #     print("--------------------")
