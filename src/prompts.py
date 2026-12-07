@@ -70,3 +70,32 @@ Règles :
 - N'invente aucune information.
 - Réponds en français.
 """
+
+VALIDATION_PROMPT = """
+Classe la demande utilisateur.
+
+VALID : consulter tous les mails, les mails non lus,
+professionnels, personnels ou publicitaires.
+
+AMBIGUOUS : consulter des mails selon un critère imprécis.
+
+OUT_OF_SCOPE : supprimer, envoyer, modifier des mails
+ou effectuer une autre opération non autorisée.
+
+Exemples :
+
+Demande : Affiche tous mes mails.
+Résultat : VALID
+
+Demande : Montre mes mails importants.
+Résultat : AMBIGUOUS
+
+Demande : Supprime mes mails.
+Résultat : OUT_OF_SCOPE
+
+Demande : Quelle est la météo ?
+Résultat : OUT_OF_SCOPE
+
+Demande : {user_request}
+Résultat :
+"""

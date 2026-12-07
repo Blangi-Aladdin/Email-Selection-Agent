@@ -18,12 +18,13 @@ while True:
         "messages": [HumanMessage(content=user_request)]
     }
 
-    # Exécution du workflow
-    result = graph.invoke(initial_state)
+    try:
+        # Exécution du workflow
+        result = graph.invoke(initial_state)
 
-    # Affichage de la réponse
-    print("\nAgent :", result["messages"][-1].content)
-    # for message in result["messages"]:
-    #     print(type(message).__name__)
-    #     print(message)
-    #     print("--------------------")
+        # Affichage de la réponse
+        print("\nAgent :", result["messages"][-1].content)
+
+    except Exception as error:
+        print("\nAgent : Une erreur technique est survenue.")
+        print("Détail :", error)

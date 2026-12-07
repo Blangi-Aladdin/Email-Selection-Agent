@@ -30,5 +30,213 @@
         "body": "Merci de préparer le rapport pour lundi.",
         "date": "2026-12-03",
         "read": false
+    },
+    {
+        "id": 5,
+        "sender": "rh@example.com",
+        "subject": "Contrat de travail",
+        "body": "Merci de signer votre contrat.",
+        "date": "2026-12-07",
+        "read": false
+    },
+    {
+        "id": 6,
+        "sender": "direction@example.com",
+        "subject": "Rapport mensuel",
+        "body": "Envoyez le rapport avant vendredi.",
+        "date": "2026-12-07",
+        "read": true
+    },
+    {
+        "id": 7,
+        "sender": "client@example.com",
+        "subject": "Livraison du projet",
+        "body": "Pouvez-vous confirmer la livraison ?",
+        "date": "2026-12-07",
+        "read": false
+    },
+    {
+        "id": 8,
+        "sender": "collegue@example.com",
+        "subject": "Formation Python",
+        "body": "Votre inscription à la formation interne est validée.",
+        "date": "2026-12-07",
+        "read": false
+    },
+    {
+        "id": 9,
+        "sender": "recruteur@example.com",
+        "subject": "Candidature",
+        "body": "Votre candidature a été retenue.",
+        "date": "2026-12-07",
+        "read": true
+    },
+    {
+        "id": 10,
+        "sender": "manager@example.com",
+        "subject": "Déjeuner d'équipe",
+        "body": "Déjeuner de travail pour préparer le prochain projet.",
+        "date": "2026-12-07",
+        "read": false
+    },
+    {
+        "id": 11,
+        "sender": "support@example.com",
+        "subject": "Incident serveur",
+        "body": "Merci de vérifier les erreurs de production.",
+        "date": "2026-12-07",
+        "read": false
+    },
+    {
+        "id": 12,
+        "sender": "partenaire@example.com",
+        "subject": "Conférence IA",
+        "body": "Vous représenterez notre entreprise à la conférence.",
+        "date": "2026-12-07",
+        "read": true
+    },
+    {
+        "id": 13,
+        "sender": "famille@example.com",
+        "subject": "Anniversaire",
+        "body": "Viens fêter mon anniversaire dimanche.",
+        "date": "2026-12-07",
+        "read": false
+    },
+    {
+        "id": 14,
+        "sender": "ami@example.com",
+        "subject": "Vacances",
+        "body": "On organise un voyage ensemble ?",
+        "date": "2026-12-07",
+        "read": false
+    },
+    {
+        "id": 15,
+        "sender": "frere@example.com",
+        "subject": "Nouvelles",
+        "body": "Comment vas-tu cette semaine ?",
+        "date": "2026-12-07",
+        "read": true
+    },
+    {
+        "id": 16,
+        "sender": "cousin@example.com",
+        "subject": "Mariage",
+        "body": "Nous vous invitons à notre mariage.",
+        "date": "2026-12-07",
+        "read": false
+    },
+    {
+        "id": 17,
+        "sender": "parent@example.com",
+        "subject": "Dîner",
+        "body": "On mange ensemble ce soir ?",
+        "date": "2026-12-07",
+        "read": false
+    },
+    {
+        "id": 18,
+        "sender": "ami@example.com",
+        "subject": "Football",
+        "body": "Tu viens jouer samedi ?",
+        "date": "2026-12-07",
+        "read": true
+    },
+    {
+        "id": 19,
+        "sender": "voisin@example.com",
+        "subject": "Clés",
+        "body": "Peux-tu récupérer mes clés ?",
+        "date": "2026-12-07",
+        "read": false
+    },
+    {
+        "id": 20,
+        "sender": "ami@example.com",
+        "subject": "Projet de vacances",
+        "body": "Voici notre programme pour cet été.",
+        "date": "2026-12-07",
+        "read": false
+    },
+    {
+        "id": 21,
+        "sender": "soeur@example.com",
+        "subject": "Entretien",
+        "body": "Comment s'est passé ton entretien ? Bisous.",
+        "date": "2026-12-07",
+        "read": true
+    },
+    {
+        "id": 22,
+        "sender": "boutique@example.com",
+        "subject": "Soldes",
+        "body": "Profitez de 40 % de réduction.",
+        "date": "2026-12-07",
+        "read": false
+    },
+    {
+        "id": 23,
+        "sender": "voyage@example.com",
+        "subject": "Offre vacances",
+        "body": "Réservez maintenant à prix réduit.",
+        "date": "2026-12-07",
+        "read": false
+    },
+    {
+        "id": 24,
+        "sender": "magasin@example.com",
+        "subject": "Vente privée",
+        "body": "Découvrez nos offres exclusives.",
+        "date": "2026-12-07",
+        "read": true
+    },
+    {
+        "id": 25,
+        "sender": "banque@example.com",
+        "subject": "Offre de crédit",
+        "body": "Souscrivez à notre offre promotionnelle.",
+        "date": "2026-12-07",
+        "read": false
+    },
+    {
+        "id": 26,
+        "sender": "formation@example.com",
+        "subject": "Formation IA",
+        "body": "Achetez notre formation avec 30 % de réduction.",
+        "date": "2026-12-07",
+        "read": false
+    },
+    {
+        "id": 27,
+        "sender": "logiciel@example.com",
+        "subject": "Solution entreprise",
+        "body": "Essayez notre logiciel professionnel gratuitement.",
+        "date": "2026-12-07",
+        "read": true
+    },
+    {
+        "id": 28,
+        "sender": "restaurant@example.com",
+        "subject": "Invitation exclusive",
+        "body": "Réservez votre table et bénéficiez de 20 % de réduction.",
+        "date": "2026-12-07",
+        "read": false
+    },
+    {
+        "id": 29,
+        "sender": "recrutement@example.com",
+        "subject": "Boostez votre carrière",
+        "body": "Achetez notre abonnement premium pour trouver un emploi.",
+        "date": "2026-12-07",
+        "read": false
+    },
+    {
+        "id": 30,
+        "sender": "assurance@example.com",
+        "subject": "Offre professionnelle",
+        "body": "Souscrivez aujourd'hui et économisez 200 euros.",
+        "date": "2026-12-07",
+        "read": true
     }
 ]

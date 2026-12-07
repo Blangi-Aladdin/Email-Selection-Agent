@@ -6,7 +6,8 @@ from src.tools import (
     get_unread_emails,
     get_emails_by_category
 )
-from src.prompts import CLASSIFICATION_PROMPT
+from src.prompts import CLASSIFICATION_PROMPT, VALIDATION_PROMPT
+
 
 # Charger les variables d'environnement
 load_dotenv()
@@ -43,3 +44,22 @@ def classify_email(subject: str, body: str) -> str:
 
     # Nettoyage de la réponse
     return response.strip().removeprefix("Catégorie :").strip()
+
+def validate_request(user_request: str) -> str:
+
+    # Construire le prompt de validation
+    prompt = VALIDATION_PROMPT.format(
+        user_request=user_request
+    )
+
+    # Interroger le LLM
+    response = ask_llm(prompt)
+
+    # Nettoyer la réponse
+    return (
+    response.strip()
+    .upper()
+    .removeprefix("RESULT:")
+    .removeprefix("RÉSULTAT :")
+    .strip()
+    )

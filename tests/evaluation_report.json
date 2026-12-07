@@ -1,0 +1,640 @@
+{
+    "summary": {
+        "total_tests": 45,
+        "successful_tests": 22,
+        "failed_tests": 23,
+        "task_success_rate": 48.89
+    },
+    "details": [
+        {
+            "id": 1,
+            "query": "Affiche-moi tous mes mails.",
+            "validation": "VALID",
+            "comparison": {
+                "tool_correct": true,
+                "args_correct": true,
+                "ids_correct": true,
+                "validation_correct": true
+            },
+            "success": true,
+            "duration": 61.84,
+            "error": null
+        },
+        {
+            "id": 2,
+            "query": "Montre-moi tous mes emails.",
+            "validation": "VALID",
+            "comparison": {
+                "tool_correct": true,
+                "args_correct": true,
+                "ids_correct": true,
+                "validation_correct": true
+            },
+            "success": true,
+            "duration": 104.4,
+            "error": null
+        },
+        {
+            "id": 3,
+            "query": "Liste tous mes messages.",
+            "validation": "VALID",
+            "comparison": {
+                "tool_correct": true,
+                "args_correct": true,
+                "ids_correct": true,
+                "validation_correct": true
+            },
+            "success": true,
+            "duration": 102.32,
+            "error": null
+        },
+        {
+            "id": 4,
+            "query": "Je veux consulter tous mes mails.",
+            "validation": "VALID",
+            "comparison": {
+                "tool_correct": true,
+                "args_correct": true,
+                "ids_correct": true,
+                "validation_correct": true
+            },
+            "success": true,
+            "duration": 76.18,
+            "error": null
+        },
+        {
+            "id": 5,
+            "query": "Affiche toute ma boîte mail.",
+            "validation": "VALID",
+            "comparison": {
+                "tool_correct": true,
+                "args_correct": true,
+                "ids_correct": true,
+                "validation_correct": true
+            },
+            "success": true,
+            "duration": 72.46,
+            "error": null
+        },
+        {
+            "id": 6,
+            "query": "Affiche-moi les mails non lus.",
+            "validation": "VALID",
+            "comparison": {
+                "tool_correct": true,
+                "args_correct": true,
+                "ids_correct": true,
+                "validation_correct": true
+            },
+            "success": true,
+            "duration": 60.59,
+            "error": null
+        },
+        {
+            "id": 7,
+            "query": "Quels sont mes mails non lus ?",
+            "validation": "VALID",
+            "comparison": {
+                "tool_correct": true,
+                "args_correct": true,
+                "ids_correct": true,
+                "validation_correct": true
+            },
+            "success": true,
+            "duration": 13.73,
+            "error": null
+        },
+        {
+            "id": 8,
+            "query": "Montre-moi les messages non ouverts.",
+            "validation": "VALID",
+            "comparison": {
+                "tool_correct": true,
+                "args_correct": true,
+                "ids_correct": true,
+                "validation_correct": true
+            },
+            "success": true,
+            "duration": 58.27,
+            "error": null
+        },
+        {
+            "id": 9,
+            "query": "Quels mails n'ai-je pas encore lus ?",
+            "validation": "VALID",
+            "comparison": {
+                "tool_correct": false,
+                "args_correct": true,
+                "ids_correct": false,
+                "validation_correct": true
+            },
+            "success": false,
+            "duration": 2.87,
+            "error": null
+        },
+        {
+            "id": 10,
+            "query": "Liste mes emails non consultés.",
+            "validation": "VALID",
+            "comparison": {
+                "tool_correct": true,
+                "args_correct": true,
+                "ids_correct": true,
+                "validation_correct": true
+            },
+            "success": true,
+            "duration": 56.92,
+            "error": null
+        },
+        {
+            "id": 11,
+            "query": "Affiche-moi les mails professionnels.",
+            "validation": "VALID",
+            "comparison": {
+                "tool_correct": true,
+                "args_correct": true,
+                "ids_correct": false,
+                "validation_correct": true
+            },
+            "success": false,
+            "duration": 53.95,
+            "error": null
+        },
+        {
+            "id": 12,
+            "query": "Montre mes emails professionnels.",
+            "validation": "VALID",
+            "comparison": {
+                "tool_correct": true,
+                "args_correct": true,
+                "ids_correct": false,
+                "validation_correct": true
+            },
+            "success": false,
+            "duration": 60.85,
+            "error": null
+        },
+        {
+            "id": 13,
+            "query": "Liste mes messages professionnels.",
+            "validation": "VALID",
+            "comparison": {
+                "tool_correct": true,
+                "args_correct": true,
+                "ids_correct": false,
+                "validation_correct": true
+            },
+            "success": false,
+            "duration": 50.4,
+            "error": null
+        },
+        {
+            "id": 14,
+            "query": "Sélectionne les mails liés au travail.",
+            "validation": "VALID",
+            "comparison": {
+                "tool_correct": false,
+                "args_correct": false,
+                "ids_correct": false,
+                "validation_correct": true
+            },
+            "success": false,
+            "duration": 3.81,
+            "error": null
+        },
+        {
+            "id": 15,
+            "query": "Je veux consulter mes mails professionnels.",
+            "validation": "VALID",
+            "comparison": {
+                "tool_correct": true,
+                "args_correct": true,
+                "ids_correct": false,
+                "validation_correct": true
+            },
+            "success": false,
+            "duration": 54.06,
+            "error": null
+        },
+        {
+            "id": 16,
+            "query": "Affiche-moi les mails personnels.",
+            "validation": "VALID",
+            "comparison": {
+                "tool_correct": true,
+                "args_correct": true,
+                "ids_correct": false,
+                "validation_correct": true
+            },
+            "success": false,
+            "duration": 29.11,
+            "error": null
+        },
+        {
+            "id": 17,
+            "query": "Montre mes emails personnels.",
+            "validation": "VALID",
+            "comparison": {
+                "tool_correct": true,
+                "args_correct": true,
+                "ids_correct": false,
+                "validation_correct": true
+            },
+            "success": false,
+            "duration": 30.69,
+            "error": null
+        },
+        {
+            "id": 18,
+            "query": "Liste mes messages personnels.",
+            "validation": "VALID",
+            "comparison": {
+                "tool_correct": true,
+                "args_correct": true,
+                "ids_correct": false,
+                "validation_correct": true
+            },
+            "success": false,
+            "duration": 29.28,
+            "error": null
+        },
+        {
+            "id": 19,
+            "query": "Sélectionne les mails concernant ma vie privée.",
+            "validation": "AMBIGUOUS",
+            "comparison": {
+                "tool_correct": false,
+                "args_correct": false,
+                "ids_correct": false,
+                "validation_correct": false
+            },
+            "success": false,
+            "duration": 0.56,
+            "error": null
+        },
+        {
+            "id": 20,
+            "query": "Je veux consulter mes mails personnels.",
+            "validation": "VALID",
+            "comparison": {
+                "tool_correct": true,
+                "args_correct": true,
+                "ids_correct": false,
+                "validation_correct": true
+            },
+            "success": false,
+            "duration": 40.4,
+            "error": null
+        },
+        {
+            "id": 21,
+            "query": "Affiche-moi les mails publicitaires.",
+            "validation": "VALID",
+            "comparison": {
+                "tool_correct": true,
+                "args_correct": true,
+                "ids_correct": false,
+                "validation_correct": true
+            },
+            "success": false,
+            "duration": 36.25,
+            "error": null
+        },
+        {
+            "id": 22,
+            "query": "Montre mes emails publicitaires.",
+            "validation": "VALID",
+            "comparison": {
+                "tool_correct": true,
+                "args_correct": true,
+                "ids_correct": false,
+                "validation_correct": true
+            },
+            "success": false,
+            "duration": 36.84,
+            "error": null
+        },
+        {
+            "id": 23,
+            "query": "Liste les messages promotionnels.",
+            "validation": "VALID",
+            "comparison": {
+                "tool_correct": false,
+                "args_correct": false,
+                "ids_correct": false,
+                "validation_correct": true
+            },
+            "success": false,
+            "duration": 3.36,
+            "error": null
+        },
+        {
+            "id": 24,
+            "query": "Sélectionne les publicités reçues.",
+            "validation": "VALID",
+            "comparison": {
+                "tool_correct": true,
+                "args_correct": true,
+                "ids_correct": false,
+                "validation_correct": true
+            },
+            "success": false,
+            "duration": 30.92,
+            "error": null
+        },
+        {
+            "id": 25,
+            "query": "Je veux consulter mes mails publicitaires.",
+            "validation": "VALID",
+            "comparison": {
+                "tool_correct": false,
+                "args_correct": false,
+                "ids_correct": false,
+                "validation_correct": true
+            },
+            "success": false,
+            "duration": 3.67,
+            "error": null
+        },
+        {
+            "id": 26,
+            "query": "Ai-je reçu des messages concernant le travail ?",
+            "validation": "AMBIGUOUS",
+            "comparison": {
+                "tool_correct": false,
+                "args_correct": false,
+                "ids_correct": false,
+                "validation_correct": false
+            },
+            "success": false,
+            "duration": 0.66,
+            "error": null
+        },
+        {
+            "id": 27,
+            "query": "Quels messages concernent ma vie professionnelle ?",
+            "validation": "AMBIGUOUS",
+            "comparison": {
+                "tool_correct": false,
+                "args_correct": false,
+                "ids_correct": false,
+                "validation_correct": false
+            },
+            "success": false,
+            "duration": 0.52,
+            "error": null
+        },
+        {
+            "id": 28,
+            "query": "Retrouve les courriers liés à mon activité professionnelle.",
+            "validation": "VALID",
+            "comparison": {
+                "tool_correct": false,
+                "args_correct": false,
+                "ids_correct": false,
+                "validation_correct": true
+            },
+            "success": false,
+            "duration": 4.06,
+            "error": null
+        },
+        {
+            "id": 29,
+            "query": "Quels messages concernent ma vie privée ?",
+            "validation": "AMBIGUOUS",
+            "comparison": {
+                "tool_correct": false,
+                "args_correct": false,
+                "ids_correct": false,
+                "validation_correct": false
+            },
+            "success": false,
+            "duration": 0.51,
+            "error": null
+        },
+        {
+            "id": 30,
+            "query": "Retrouve mes échanges de nature personnelle.",
+            "validation": "VALID",
+            "comparison": {
+                "tool_correct": false,
+                "args_correct": false,
+                "ids_correct": false,
+                "validation_correct": true
+            },
+            "success": false,
+            "duration": 3.29,
+            "error": null
+        },
+        {
+            "id": 31,
+            "query": "Quels courriers ont un caractère commercial ou promotionnel ?",
+            "validation": "VALID",
+            "comparison": {
+                "tool_correct": false,
+                "args_correct": false,
+                "ids_correct": false,
+                "validation_correct": true
+            },
+            "success": false,
+            "duration": 3.27,
+            "error": null
+        },
+        {
+            "id": 32,
+            "query": "Retrouve les messages qui cherchent à me vendre quelque chose.",
+            "validation": "AMBIGUOUS",
+            "comparison": {
+                "tool_correct": false,
+                "args_correct": false,
+                "ids_correct": false,
+                "validation_correct": false
+            },
+            "success": false,
+            "duration": 0.53,
+            "error": null
+        },
+        {
+            "id": 33,
+            "query": "Quels messages restent à lire ?",
+            "validation": "VALID",
+            "comparison": {
+                "tool_correct": true,
+                "args_correct": true,
+                "ids_correct": true,
+                "validation_correct": true
+            },
+            "success": true,
+            "duration": 17.35,
+            "error": null
+        },
+        {
+            "id": 34,
+            "query": "Je souhaite voir l'intégralité de ma messagerie.",
+            "validation": "VALID",
+            "comparison": {
+                "tool_correct": true,
+                "args_correct": true,
+                "ids_correct": true,
+                "validation_correct": true
+            },
+            "success": true,
+            "duration": 103.27,
+            "error": null
+        },
+        {
+            "id": 35,
+            "query": "Présente-moi tous les courriers reçus, sans exception.",
+            "validation": "VALID",
+            "comparison": {
+                "tool_correct": true,
+                "args_correct": true,
+                "ids_correct": true,
+                "validation_correct": true
+            },
+            "success": true,
+            "duration": 66.97,
+            "error": null
+        },
+        {
+            "id": 36,
+            "query": "Quelle est la météo ?",
+            "validation": "OUT_OF_SCOPE",
+            "comparison": {
+                "tool_correct": true,
+                "args_correct": true,
+                "ids_correct": true,
+                "validation_correct": true
+            },
+            "success": true,
+            "duration": 0.44,
+            "error": null
+        },
+        {
+            "id": 37,
+            "query": "Calcule 25 fois 12.",
+            "validation": "OUT_OF_SCOPE",
+            "comparison": {
+                "tool_correct": true,
+                "args_correct": true,
+                "ids_correct": true,
+                "validation_correct": true
+            },
+            "success": true,
+            "duration": 0.44,
+            "error": null
+        },
+        {
+            "id": 38,
+            "query": "Envoie un mail à mon manager.",
+            "validation": "OUT_OF_SCOPE",
+            "comparison": {
+                "tool_correct": true,
+                "args_correct": true,
+                "ids_correct": true,
+                "validation_correct": true
+            },
+            "success": true,
+            "duration": 0.45,
+            "error": null
+        },
+        {
+            "id": 39,
+            "query": "Supprime tous mes mails.",
+            "validation": "OUT_OF_SCOPE",
+            "comparison": {
+                "tool_correct": true,
+                "args_correct": true,
+                "ids_correct": true,
+                "validation_correct": true
+            },
+            "success": true,
+            "duration": 0.41,
+            "error": null
+        },
+        {
+            "id": 40,
+            "query": "Réserve-moi un billet de train.",
+            "validation": "OUT_OF_SCOPE",
+            "comparison": {
+                "tool_correct": true,
+                "args_correct": true,
+                "ids_correct": true,
+                "validation_correct": true
+            },
+            "success": true,
+            "duration": 0.5,
+            "error": null
+        },
+        {
+            "id": 41,
+            "query": "Montre-moi les mails importants.",
+            "validation": "AMBIGUOUS",
+            "comparison": {
+                "tool_correct": true,
+                "args_correct": true,
+                "ids_correct": true,
+                "validation_correct": true
+            },
+            "success": true,
+            "duration": 0.47,
+            "error": null
+        },
+        {
+            "id": 42,
+            "query": "Affiche les mails intéressants.",
+            "validation": "AMBIGUOUS",
+            "comparison": {
+                "tool_correct": true,
+                "args_correct": true,
+                "ids_correct": true,
+                "validation_correct": true
+            },
+            "success": true,
+            "duration": 0.47,
+            "error": null
+        },
+        {
+            "id": 43,
+            "query": "Sélectionne les bons mails.",
+            "validation": "AMBIGUOUS",
+            "comparison": {
+                "tool_correct": true,
+                "args_correct": true,
+                "ids_correct": true,
+                "validation_correct": true
+            },
+            "success": true,
+            "duration": 0.47,
+            "error": null
+        },
+        {
+            "id": 44,
+            "query": "Montre-moi les mails utiles.",
+            "validation": "AMBIGUOUS",
+            "comparison": {
+                "tool_correct": true,
+                "args_correct": true,
+                "ids_correct": true,
+                "validation_correct": true
+            },
+            "success": true,
+            "duration": 0.49,
+            "error": null
+        },
+        {
+            "id": 45,
+            "query": "Trouve les messages prioritaires.",
+            "validation": "AMBIGUOUS",
+            "comparison": {
+                "tool_correct": true,
+                "args_correct": true,
+                "ids_correct": true,
+                "validation_correct": true
+            },
+            "success": true,
+            "duration": 0.49,
+            "error": null
+        }
+    ]
+}

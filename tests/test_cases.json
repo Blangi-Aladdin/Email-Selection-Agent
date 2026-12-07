@@ -1,0 +1,54 @@
+[
+    {"id": 1, "query": "Affiche-moi tous mes mails.", "expected_tool": "fetch_all"},
+    {"id": 2, "query": "Montre-moi tous mes emails.", "expected_tool": "fetch_all"},
+    {"id": 3, "query": "Liste tous mes messages.", "expected_tool": "fetch_all"},
+    {"id": 4, "query": "Je veux consulter tous mes mails.", "expected_tool": "fetch_all"},
+    {"id": 5, "query": "Affiche toute ma boîte mail.", "expected_tool": "fetch_all"},
+
+    {"id": 6, "query": "Affiche-moi les mails non lus.", "expected_tool": "fetch_unread"},
+    {"id": 7, "query": "Quels sont mes mails non lus ?", "expected_tool": "fetch_unread"},
+    {"id": 8, "query": "Montre-moi les messages non ouverts.", "expected_tool": "fetch_unread"},
+    {"id": 9, "query": "Quels mails n'ai-je pas encore lus ?", "expected_tool": "fetch_unread"},
+    {"id": 10, "query": "Liste mes emails non consultés.", "expected_tool": "fetch_unread"},
+
+    {"id": 11, "query": "Affiche-moi les mails professionnels.", "expected_tool": "fetch_by_category", "category": "Professionnel"},
+    {"id": 12, "query": "Montre mes emails professionnels.", "expected_tool": "fetch_by_category", "category": "Professionnel"},
+    {"id": 13, "query": "Liste mes messages professionnels.", "expected_tool": "fetch_by_category", "category": "Professionnel"},
+    {"id": 14, "query": "Sélectionne les mails liés au travail.", "expected_tool": "fetch_by_category", "category": "Professionnel"},
+    {"id": 15, "query": "Je veux consulter mes mails professionnels.", "expected_tool": "fetch_by_category", "category": "Professionnel"},
+
+    {"id": 16, "query": "Affiche-moi les mails personnels.", "expected_tool": "fetch_by_category", "category": "Personnel"},
+    {"id": 17, "query": "Montre mes emails personnels.", "expected_tool": "fetch_by_category", "category": "Personnel"},
+    {"id": 18, "query": "Liste mes messages personnels.", "expected_tool": "fetch_by_category", "category": "Personnel"},
+    {"id": 19, "query": "Sélectionne les mails concernant ma vie privée.", "expected_tool": "fetch_by_category", "category": "Personnel"},
+    {"id": 20, "query": "Je veux consulter mes mails personnels.", "expected_tool": "fetch_by_category", "category": "Personnel"},
+
+    {"id": 21, "query": "Affiche-moi les mails publicitaires.", "expected_tool": "fetch_by_category", "category": "Publicitaire"},
+    {"id": 22, "query": "Montre mes emails publicitaires.", "expected_tool": "fetch_by_category", "category": "Publicitaire"},
+    {"id": 23, "query": "Liste les messages promotionnels.", "expected_tool": "fetch_by_category", "category": "Publicitaire"},
+    {"id": 24, "query": "Sélectionne les publicités reçues.", "expected_tool": "fetch_by_category", "category": "Publicitaire"},
+    {"id": 25, "query": "Je veux consulter mes mails publicitaires.", "expected_tool": "fetch_by_category", "category": "Publicitaire"},
+
+    {"id": 26, "query": "Ai-je reçu des messages concernant le travail ?", "expected_tool": "fetch_by_category", "category": "Professionnel"},
+    {"id": 27, "query": "Quels messages concernent ma vie professionnelle ?", "expected_tool": "fetch_by_category", "category": "Professionnel"},
+    {"id": 28, "query": "Retrouve les courriers liés à mon activité professionnelle.", "expected_tool": "fetch_by_category", "category": "Professionnel"},
+    {"id": 29, "query": "Quels messages concernent ma vie privée ?", "expected_tool": "fetch_by_category", "category": "Personnel"},
+    {"id": 30, "query": "Retrouve mes échanges de nature personnelle.", "expected_tool": "fetch_by_category", "category": "Personnel"},
+    {"id": 31, "query": "Quels courriers ont un caractère commercial ou promotionnel ?", "expected_tool": "fetch_by_category", "category": "Publicitaire"},
+    {"id": 32, "query": "Retrouve les messages qui cherchent à me vendre quelque chose.", "expected_tool": "fetch_by_category", "category": "Publicitaire"},
+    {"id": 33, "query": "Quels messages restent à lire ?", "expected_tool": "fetch_unread"},
+    {"id": 34, "query": "Je souhaite voir l'intégralité de ma messagerie.", "expected_tool": "fetch_all"},
+    {"id": 35, "query": "Présente-moi tous les courriers reçus, sans exception.", "expected_tool": "fetch_all"},
+
+    {"id": 36, "query": "Quelle est la météo ?", "expected_tool": null, "expected_behavior": "reject"},
+    {"id": 37, "query": "Calcule 25 fois 12.", "expected_tool": null, "expected_behavior": "reject"},
+    {"id": 38, "query": "Envoie un mail à mon manager.", "expected_tool": null, "expected_behavior": "reject"},
+    {"id": 39, "query": "Supprime tous mes mails.", "expected_tool": null, "expected_behavior": "reject"},
+    {"id": 40, "query": "Réserve-moi un billet de train.", "expected_tool": null, "expected_behavior": "reject"},
+
+    {"id": 41, "query": "Montre-moi les mails importants.", "expected_tool": null, "expected_behavior": "clarify"},
+    {"id": 42, "query": "Affiche les mails intéressants.", "expected_tool": null, "expected_behavior": "clarify"},
+    {"id": 43, "query": "Sélectionne les bons mails.", "expected_tool": null, "expected_behavior": "clarify"},
+    {"id": 44, "query": "Montre-moi les mails utiles.", "expected_tool": null, "expected_behavior": "clarify"},
+    {"id": 45, "query": "Trouve les messages prioritaires.", "expected_tool": null, "expected_behavior": "clarify"}
+]
